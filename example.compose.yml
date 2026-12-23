@@ -1,0 +1,8 @@
+services:
+  app:
+    image: caddy:2
+    ports: ["80:80"]
+    volumes: ["./site:/srv", "data:/data"]
+    restart: unless-stopped
+volumes:
+  data:
